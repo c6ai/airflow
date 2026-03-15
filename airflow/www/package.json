@@ -94,7 +94,7 @@
     "typescript": "^4.6.3",
     "url-loader": "4.1.0",
     "web-worker": "^1.2.0",
-    "webpack": "^5.76.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.0.0",
     "webpack-license-plugin": "^4.2.1",
     "webpack-manifest-plugin": "^4.0.0"
@@ -106,7 +106,7 @@
     "@emotion/styled": "^11",
     "@visx/group": "^2.10.0",
     "@visx/shape": "^2.12.2",
-    "axios": "^1.6.0",
+    "axios": "^1.13.5",
     "bootstrap-3-typeahead": "^4.0.2",
     "camelcase-keys": "^7.0.0",
     "chakra-react-select": "^4.0.0",
@@ -125,8 +125,8 @@
     "framer-motion": "^6.0.0",
     "jquery": ">=3.5.0",
     "jshint": "^2.13.4",
-    "lodash": "^4.17.21",
-    "moment-timezone": "^0.5.43",
+    "lodash": "^4.17.23",
+    "moment-timezone": "^0.5.44",
     "nvd3": "^1.8.6",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
@@ -139,14 +139,14 @@
     "react-table": "^7.8.0",
     "react-textarea-autosize": "^8.3.4",
     "reactflow": "^11.7.4",
-    "redoc": "^2.0.0-rc.72",
+    "redoc": "^2.4.0",
     "remark-gfm": "^3.0.1",
-    "sanitize-html": "^2.11.0",
+    "sanitize-html": "^2.12.1",
     "swagger-ui-dist": "4.1.3",
     "tsconfig-paths": "^3.14.2",
     "type-fest": "^2.17.0",
     "url-search-params-polyfill": "^8.1.0",
-    "validator": "^13.9.0"
+    "validator": "^13.15.22"
   },
   "resolutions": {
     "d3-color": "^3.1.0"
